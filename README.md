@@ -1,4 +1,4 @@
-# Loan Application System - Production Ready Backend
+# Jamii Loans
 
 A comprehensive loan management system built with Spring Boot for the Kenyan market, featuring M-Pesa integration for loan disbursements and repayments.
 
