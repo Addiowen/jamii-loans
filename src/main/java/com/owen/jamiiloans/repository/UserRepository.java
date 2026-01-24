@@ -11,6 +11,7 @@ import java.util.Optional;
 @Repository
 public interface UserRepository extends JpaRepository<User, Long> {
     Optional<User> findByEmail(String email);
+    Optional<User> findByResetToken(String resetToken);
     Optional<User> findByPhoneNumber(String phoneNumber);
     Optional<User> findByNationalId(String nationalId);
     List<User> findByRole(UserRole role);

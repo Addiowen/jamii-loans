@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.List;
 
 @Entity
@@ -42,6 +43,13 @@ public class User extends BaseEntity {
     private UserStatus status;
 
     private String address;
+
+    @Column(name = "reset_token")
+    private String resetToken;
+
+    @Column(name = "reset_token_expiry")
+    private LocalDateTime resetTokenExpiry;
+
 
     @Column(precision = 15, scale = 2)
     private BigDecimal creditLimit;
