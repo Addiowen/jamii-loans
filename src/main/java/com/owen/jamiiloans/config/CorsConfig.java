@@ -17,7 +17,7 @@ public class CorsConfig {
 
         configuration.setAllowedOriginPatterns(List.of(
                 "http://localhost:3000",
-                "http://192.168.*:3000"
+                "http://0.0.0.0:3000"
         ));
 
         configuration.setAllowedMethods(List.of(
