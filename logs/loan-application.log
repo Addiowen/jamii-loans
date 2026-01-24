@@ -7730,3 +7730,1450 @@ Caused by: org.postgresql.util.PSQLException: ERROR: syntax error at or near ";"
 2026-01-24 17:50:39 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-01-24 17:50:39 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
 2026-01-24 17:50:39 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 18:02:06 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 52035 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 18:02:06 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 18:02:07 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 18:02:07 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 21 ms. Found 4 JPA repository interfaces.
+2026-01-24 18:02:07 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 18:02:07 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 18:02:07 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 18:02:07 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 18:02:07 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 782 ms
+2026-01-24 18:02:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 18:02:07 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6238d5e0
+2026-01-24 18:02:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 18:02:07 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 18:02:07 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 18:02:07 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 18:02:07 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 18:02:07 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 18:02:07 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.011s)
+2026-01-24 18:02:07 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2026-01-24 18:02:07 [main] INFO  o.f.core.internal.command.DbMigrate - Migrating schema "public" to version "2 - add password reset fields"
+2026-01-24 18:02:07 [main] INFO  o.f.core.internal.command.DbMigrate - Successfully applied 1 migration to schema "public", now at version v2 (execution time 00:00.007s)
+2026-01-24 18:02:07 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 18:02:07 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 18:02:07 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 18:02:07 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 18:02:08 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 18:02:08 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 18:02:08 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:02:08 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 18:02:09 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 18:02:09 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@732d2b59, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1c1e971c, org.springframework.security.web.context.SecurityContextHolderFilter@3db2388e, org.springframework.security.web.header.HeaderWriterFilter@138a8c9e, org.springframework.web.filter.CorsFilter@abce494, org.springframework.security.web.authentication.logout.LogoutFilter@49e8f283, com.owen.jamiiloans.config.JwtAuthenticationFilter@7ab8c972, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1e512b3, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@a69c4c3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@65b869b4, org.springframework.security.web.session.SessionManagementFilter@35283b74, org.springframework.security.web.access.ExceptionTranslationFilter@1cc771ae, org.springframework.security.web.access.intercept.AuthorizationFilter@352bccf]
+2026-01-24 18:02:09 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 18:02:09 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 3.016 seconds (process running for 3.274)
+2026-01-24 18:04:11 [http-nio-0.0.0.0-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-24 18:04:11 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-24 18:04:12 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 9 ms
+2026-01-24 18:04:12 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:04:12 [http-nio-0.0.0.0-8080-exec-1] ERROR c.o.j.config.AuditLoggingAspect - Service Call Failed: AuthService.forgotPassword(..) | User: anonymousUser | Duration: 56ms | Error: User with email not found
+2026-01-24 18:04:12 [http-nio-0.0.0.0-8080-exec-1] ERROR c.o.j.e.GlobalExceptionHandler - Business exception: User with email not found
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.phone_number=? 
+    fetch
+        first ? rows only
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.national_id=? 
+    fetch
+        first ? rows only
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (address, created_at, credit_limit, credit_score, email, first_name, last_name, national_id, password, phone_number, reset_token, reset_token_expiry, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.jamiiloans.service.AuthService - Customer registered: owenoscar18@gmail.com
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.registerCustomer(..) | User: anonymousUser | Duration: 145ms
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: UserService.getUserByEmail(..) | User: owenoscar18@gmail.com | Duration: 2ms
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        l1_0.id,
+        l1_0.approved_at,
+        l1_0.approved_by,
+        l1_0.created_at,
+        l1_0.customer_id,
+        l1_0.disbursed_at,
+        l1_0.due_date,
+        l1_0.initiated_at,
+        l1_0.initiated_by,
+        l1_0.interest_rate,
+        l1_0.loan_number,
+        l1_0.monthly_installment,
+        l1_0.mpesa_transaction_id,
+        l1_0.outstanding_balance,
+        l1_0.paid_amount,
+        l1_0.principal_amount,
+        l1_0.purpose,
+        l1_0.rejection_reason,
+        l1_0.status,
+        l1_0.tenure_months,
+        l1_0.total_amount,
+        l1_0.updated_at 
+    from
+        loans l1_0 
+    left join
+        users c1_0 
+            on c1_0.id=l1_0.customer_id 
+    where
+        c1_0.id=?
+2026-01-24 18:06:53 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: LoanService.getCustomerLoans(..) | User: owenoscar18@gmail.com | Duration: 5ms
+2026-01-24 18:16:34 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:16:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 18:16:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 18:19:22 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 52519 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 18:19:22 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 18:19:22 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 18:19:22 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 4 JPA repository interfaces.
+2026-01-24 18:19:22 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 18:19:22 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 18:19:22 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 18:19:22 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 18:19:22 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 764 ms
+2026-01-24 18:19:22 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 18:19:23 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@16e1219f
+2026-01-24 18:19:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 18:19:23 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 18:19:23 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 18:19:23 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 18:19:23 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 18:19:23 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 18:19:23 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.037s)
+2026-01-24 18:19:23 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 2
+2026-01-24 18:19:23 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-01-24 18:19:23 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 18:19:23 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 18:19:23 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 18:19:23 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 18:19:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 18:19:23 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 18:19:23 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:19:24 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 18:19:24 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 18:19:24 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@40a923e6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2a153531, org.springframework.security.web.context.SecurityContextHolderFilter@7474bc14, org.springframework.security.web.header.HeaderWriterFilter@6a28f67a, org.springframework.web.filter.CorsFilter@4817bd3, org.springframework.security.web.authentication.logout.LogoutFilter@1c7094eb, com.owen.jamiiloans.config.JwtAuthenticationFilter@1483c738, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@39ad1fdb, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7321f698, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@30e787e2, org.springframework.security.web.session.SessionManagementFilter@37e682da, org.springframework.security.web.access.ExceptionTranslationFilter@1fae279e, org.springframework.security.web.access.intercept.AuthorizationFilter@29f0e941]
+2026-01-24 18:19:24 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 18:19:24 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 3.057 seconds (process running for 3.316)
+2026-01-24 18:25:28 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m4s998ms).
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.phone_number=? 
+    fetch
+        first ? rows only
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.national_id=? 
+    fetch
+        first ? rows only
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] ERROR c.o.j.config.AuditLoggingAspect - Service Call Failed: AuthService.registerCustomer(..) | User: anonymousUser | Duration: 62ms | Error: National ID already registered
+2026-01-24 18:29:31 [http-nio-0.0.0.0-8080-exec-1] ERROR c.o.j.e.GlobalExceptionHandler - Business exception: National ID already registered
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.phone_number=? 
+    fetch
+        first ? rows only
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.national_id=? 
+    fetch
+        first ? rows only
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (address, created_at, credit_limit, credit_score, email, first_name, last_name, national_id, password, phone_number, reset_token, reset_token_expiry, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.jamiiloans.service.AuthService - Customer registered: owencreationworks@gmail.com
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.registerCustomer(..) | User: anonymousUser | Duration: 184ms
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: UserService.getUserByEmail(..) | User: owencreationworks@gmail.com | Duration: 2ms
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        l1_0.id,
+        l1_0.approved_at,
+        l1_0.approved_by,
+        l1_0.created_at,
+        l1_0.customer_id,
+        l1_0.disbursed_at,
+        l1_0.due_date,
+        l1_0.initiated_at,
+        l1_0.initiated_by,
+        l1_0.interest_rate,
+        l1_0.loan_number,
+        l1_0.monthly_installment,
+        l1_0.mpesa_transaction_id,
+        l1_0.outstanding_balance,
+        l1_0.paid_amount,
+        l1_0.principal_amount,
+        l1_0.purpose,
+        l1_0.rejection_reason,
+        l1_0.status,
+        l1_0.tenure_months,
+        l1_0.total_amount,
+        l1_0.updated_at 
+    from
+        loans l1_0 
+    left join
+        users c1_0 
+            on c1_0.id=l1_0.customer_id 
+    where
+        c1_0.id=?
+2026-01-24 18:29:40 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: LoanService.getCustomerLoans(..) | User: owencreationworks@gmail.com | Duration: 4ms
+2026-01-24 18:30:17 [http-nio-0.0.0.0-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:30:27 [http-nio-0.0.0.0-8080-exec-4] ERROR c.o.j.config.AuditLoggingAspect - Service Call Failed: EmailServiceImpl.sendPasswordResetEmail(..) | User: anonymousUser | Duration: 10348ms | Error: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Got bad greeting from SMTP host: smtp.gmail.com, port: 465, response: [EOF]
+2026-01-24 18:30:27 [http-nio-0.0.0.0-8080-exec-4] ERROR c.o.j.config.AuditLoggingAspect - Service Call Failed: AuthService.forgotPassword(..) | User: anonymousUser | Duration: 10375ms | Error: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Got bad greeting from SMTP host: smtp.gmail.com, port: 465, response: [EOF]
+2026-01-24 18:30:27 [http-nio-0.0.0.0-8080-exec-4] ERROR c.o.j.e.GlobalExceptionHandler - Unexpected error: 
+org.springframework.mail.MailSendException: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Got bad greeting from SMTP host: smtp.gmail.com, port: 465, response: [EOF]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:410)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:317)
+	at org.springframework.mail.MailSender.send(MailSender.java:42)
+	at com.owen.jamiiloans.service.EmailServiceImpl.sendPasswordResetEmail(EmailServiceImpl.java:33)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
+	at com.owen.jamiiloans.config.AuditLoggingAspect.logServiceMethods(AuditLoggingAspect.java:36)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:637)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:627)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:71)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.owen.jamiiloans.service.EmailServiceImpl$$SpringCGLIB$$0.sendPasswordResetEmail(<generated>)
+	at com.owen.jamiiloans.service.AuthService.forgotPassword(AuthService.java:119)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
+	at com.owen.jamiiloans.config.AuditLoggingAspect.logServiceMethods(AuditLoggingAspect.java:36)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:637)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:627)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:71)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:392)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.owen.jamiiloans.service.AuthService$$SpringCGLIB$$0.forgotPassword(<generated>)
+	at com.owen.jamiiloans.controller.AuthController.forgotPassword(AuthController.java:67)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.owen.jamiiloans.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:40)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: jakarta.mail.MessagingException: Got bad greeting from SMTP host: smtp.gmail.com, port: 465, response: [EOF]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2231)
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:729)
+	at jakarta.mail.Service.connect(Service.java:345)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399)
+	... 161 common frames omitted
+2026-01-24 18:33:41 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:33:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 18:33:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 18:33:43 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 52813 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 18:33:43 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 18:33:43 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 18:33:43 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 4 JPA repository interfaces.
+2026-01-24 18:33:43 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 18:33:43 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 18:33:43 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 18:33:43 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 18:33:43 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 827 ms
+2026-01-24 18:33:44 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 18:33:44 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6cc48a17
+2026-01-24 18:33:44 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 18:33:44 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 18:33:44 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 18:33:44 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 18:33:44 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 18:33:44 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 18:33:44 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.014s)
+2026-01-24 18:33:44 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 2
+2026-01-24 18:33:44 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-01-24 18:33:44 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 18:33:44 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 18:33:44 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 18:33:44 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 18:33:44 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 18:33:44 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 18:33:44 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:33:45 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 18:33:45 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 18:33:45 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@55cbbf15, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@37e2873c, org.springframework.security.web.context.SecurityContextHolderFilter@1fae279e, org.springframework.security.web.header.HeaderWriterFilter@bcecdd, org.springframework.web.filter.CorsFilter@dcdf733, org.springframework.security.web.authentication.logout.LogoutFilter@735a3e0d, com.owen.jamiiloans.config.JwtAuthenticationFilter@f776b4a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7d24bd80, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6a28f67a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@680aa303, org.springframework.security.web.session.SessionManagementFilter@12a9889e, org.springframework.security.web.access.ExceptionTranslationFilter@251e00a0, org.springframework.security.web.access.intercept.AuthorizationFilter@71897380]
+2026-01-24 18:33:45 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 18:33:45 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 3.062 seconds (process running for 3.42)
+2026-01-24 18:34:08 [http-nio-0.0.0.0-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-24 18:34:08 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-24 18:34:08 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-01-24 18:34:08 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:34:11 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.service.EmailServiceImpl - Password reset email sent to owencreationworks@gmail.com
+2026-01-24 18:34:11 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.config.AuditLoggingAspect - Service Call: EmailServiceImpl.sendPasswordResetEmail(..) | User: anonymousUser | Duration: 3100ms
+2026-01-24 18:34:11 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.forgotPassword(..) | User: anonymousUser | Duration: 3158ms
+2026-01-24 18:34:11 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    update
+        users 
+    set
+        address=?,
+        credit_limit=?,
+        credit_score=?,
+        email=?,
+        first_name=?,
+        last_name=?,
+        national_id=?,
+        password=?,
+        phone_number=?,
+        reset_token=?,
+        reset_token_expiry=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-24 18:38:14 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:38:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 18:38:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 18:38:16 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 52885 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 18:38:16 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 18:38:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 18:38:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 39 ms. Found 4 JPA repository interfaces.
+2026-01-24 18:38:17 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 18:38:17 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 18:38:17 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 18:38:17 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 18:38:17 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 828 ms
+2026-01-24 18:38:17 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 18:38:17 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6af87130
+2026-01-24 18:38:17 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 18:38:17 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 18:38:17 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 18:38:17 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 18:38:17 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 18:38:17 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 18:38:17 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.011s)
+2026-01-24 18:38:17 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 2
+2026-01-24 18:38:17 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-01-24 18:38:17 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 18:38:17 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 18:38:17 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 18:38:17 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 18:38:17 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 18:38:18 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 18:38:18 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:38:18 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 18:38:18 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 18:38:18 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2919976e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@55cbbf15, org.springframework.security.web.context.SecurityContextHolderFilter@2927d781, org.springframework.security.web.header.HeaderWriterFilter@40c31127, org.springframework.web.filter.CorsFilter@37e2873c, org.springframework.security.web.authentication.logout.LogoutFilter@8dbe78f, com.owen.jamiiloans.config.JwtAuthenticationFilter@5dd62f07, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@411db18d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7d24bd80, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@dcdf733, org.springframework.security.web.session.SessionManagementFilter@70a8d2e1, org.springframework.security.web.access.ExceptionTranslationFilter@30ee1a38, org.springframework.security.web.access.intercept.AuthorizationFilter@6740b169]
+2026-01-24 18:38:19 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 18:38:19 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 2.943 seconds (process running for 3.182)
+2026-01-24 18:39:33 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:39:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 18:39:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 18:39:36 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 53099 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 18:39:36 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 18:39:36 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 18:39:36 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 4 JPA repository interfaces.
+2026-01-24 18:39:36 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 18:39:36 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 18:39:36 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 18:39:36 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 18:39:36 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 801 ms
+2026-01-24 18:39:36 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 18:39:36 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5329f6b3
+2026-01-24 18:39:36 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 18:39:36 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 18:39:36 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 18:39:36 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 18:39:36 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 18:39:37 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 18:39:37 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.011s)
+2026-01-24 18:39:37 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 2
+2026-01-24 18:39:37 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-01-24 18:39:37 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 18:39:37 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 18:39:37 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 18:39:37 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 18:39:37 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 18:39:37 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 18:39:37 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 18:39:38 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 18:39:38 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 18:39:38 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4f3f8115, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3713ebe9, org.springframework.security.web.context.SecurityContextHolderFilter@39badc71, org.springframework.security.web.header.HeaderWriterFilter@2e6c69f, org.springframework.web.filter.CorsFilter@c04a1ca, org.springframework.security.web.authentication.logout.LogoutFilter@6b732d6, com.owen.jamiiloans.config.JwtAuthenticationFilter@2e76ade9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@75eed00f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6ae729fb, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7f37f6b6, org.springframework.security.web.session.SessionManagementFilter@6ca6a1a6, org.springframework.security.web.access.ExceptionTranslationFilter@1a8b10dd, org.springframework.security.web.access.intercept.AuthorizationFilter@506d7831]
+2026-01-24 18:39:38 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 18:39:38 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 2.999 seconds (process running for 3.263)
+2026-01-24 18:40:25 [http-nio-0.0.0.0-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-24 18:40:25 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-24 18:40:25 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2026-01-24 18:40:25 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:40:29 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.service.EmailServiceImpl - Password reset email sent to owencreationworks@gmail.com
+2026-01-24 18:40:29 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.config.AuditLoggingAspect - Service Call: EmailServiceImpl.sendPasswordResetEmail(..) | User: anonymousUser | Duration: 3343ms
+2026-01-24 18:40:29 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.forgotPassword(..) | User: anonymousUser | Duration: 3403ms
+2026-01-24 18:40:29 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    update
+        users 
+    set
+        address=?,
+        credit_limit=?,
+        credit_score=?,
+        email=?,
+        first_name=?,
+        last_name=?,
+        national_id=?,
+        password=?,
+        phone_number=?,
+        reset_token=?,
+        reset_token_expiry=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.phone_number=? 
+    fetch
+        first ? rows only
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.national_id=? 
+    fetch
+        first ? rows only
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (address, created_at, credit_limit, credit_score, email, first_name, last_name, national_id, password, phone_number, reset_token, reset_token_expiry, role, status, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.jamiiloans.service.AuthService - Customer registered: wakarojoseph8@gmail.com
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.registerCustomer(..) | User: anonymousUser | Duration: 133ms
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: UserService.getUserByEmail(..) | User: wakarojoseph8@gmail.com | Duration: 2ms
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        l1_0.id,
+        l1_0.approved_at,
+        l1_0.approved_by,
+        l1_0.created_at,
+        l1_0.customer_id,
+        l1_0.disbursed_at,
+        l1_0.due_date,
+        l1_0.initiated_at,
+        l1_0.initiated_by,
+        l1_0.interest_rate,
+        l1_0.loan_number,
+        l1_0.monthly_installment,
+        l1_0.mpesa_transaction_id,
+        l1_0.outstanding_balance,
+        l1_0.paid_amount,
+        l1_0.principal_amount,
+        l1_0.purpose,
+        l1_0.rejection_reason,
+        l1_0.status,
+        l1_0.tenure_months,
+        l1_0.total_amount,
+        l1_0.updated_at 
+    from
+        loans l1_0 
+    left join
+        users c1_0 
+            on c1_0.id=l1_0.customer_id 
+    where
+        c1_0.id=?
+2026-01-24 18:45:41 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: LoanService.getCustomerLoans(..) | User: wakarojoseph8@gmail.com | Duration: 3ms
+2026-01-24 18:45:53 [http-nio-0.0.0.0-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:45:56 [http-nio-0.0.0.0-8080-exec-4] INFO  c.o.j.service.EmailServiceImpl - Password reset email sent to wakarojoseph8@gmail.com
+2026-01-24 18:45:56 [http-nio-0.0.0.0-8080-exec-4] INFO  c.o.j.config.AuditLoggingAspect - Service Call: EmailServiceImpl.sendPasswordResetEmail(..) | User: anonymousUser | Duration: 3070ms
+2026-01-24 18:45:56 [http-nio-0.0.0.0-8080-exec-4] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.forgotPassword(..) | User: anonymousUser | Duration: 3098ms
+2026-01-24 18:45:56 [http-nio-0.0.0.0-8080-exec-4] DEBUG org.hibernate.SQL - 
+    update
+        users 
+    set
+        address=?,
+        credit_limit=?,
+        credit_score=?,
+        email=?,
+        first_name=?,
+        last_name=?,
+        national_id=?,
+        password=?,
+        phone_number=?,
+        reset_token=?,
+        reset_token_expiry=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-24 18:56:51 [http-nio-0.0.0.0-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 18:56:54 [http-nio-0.0.0.0-8080-exec-5] INFO  c.o.j.service.EmailServiceImpl - Password reset email sent to wakarojoseph8@gmail.com
+2026-01-24 18:56:54 [http-nio-0.0.0.0-8080-exec-5] INFO  c.o.j.config.AuditLoggingAspect - Service Call: EmailServiceImpl.sendPasswordResetEmail(..) | User: anonymousUser | Duration: 3803ms
+2026-01-24 18:56:54 [http-nio-0.0.0.0-8080-exec-5] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.forgotPassword(..) | User: anonymousUser | Duration: 3824ms
+2026-01-24 18:56:54 [http-nio-0.0.0.0-8080-exec-5] DEBUG org.hibernate.SQL - 
+    update
+        users 
+    set
+        address=?,
+        credit_limit=?,
+        credit_score=?,
+        email=?,
+        first_name=?,
+        last_name=?,
+        national_id=?,
+        password=?,
+        phone_number=?,
+        reset_token=?,
+        reset_token_expiry=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-24 19:00:36 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 19:00:36 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 19:00:36 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 19:00:38 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 53495 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 19:00:38 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 19:00:39 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 19:00:39 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 24 ms. Found 4 JPA repository interfaces.
+2026-01-24 19:00:39 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 19:00:39 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 19:00:39 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 19:00:39 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 19:00:39 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 808 ms
+2026-01-24 19:00:39 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 19:00:39 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1bee0085
+2026-01-24 19:00:39 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 19:00:39 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 19:00:39 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 19:00:39 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 19:00:39 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 19:00:39 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 19:00:39 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.014s)
+2026-01-24 19:00:39 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 2
+2026-01-24 19:00:39 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-01-24 19:00:39 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 19:00:39 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 19:00:39 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 19:00:39 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 19:00:39 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 19:00:40 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 19:00:40 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 19:00:40 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 19:00:41 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 19:00:41 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3aef4650, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@25eadfe6, org.springframework.security.web.context.SecurityContextHolderFilter@34672fb, org.springframework.security.web.header.HeaderWriterFilter@70a8d2e1, org.springframework.web.filter.CorsFilter@3ac23fe7, org.springframework.security.web.authentication.logout.LogoutFilter@55cbbf15, com.owen.jamiiloans.config.JwtAuthenticationFilter@14c7ab73, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3f693a39, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@787f97b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1a8b10dd, org.springframework.security.web.session.SessionManagementFilter@7cc9970a, org.springframework.security.web.access.ExceptionTranslationFilter@c9dcfcd, org.springframework.security.web.access.intercept.AuthorizationFilter@7a6cab6f]
+2026-01-24 19:00:41 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 19:00:41 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 3.027 seconds (process running for 3.316)
+2026-01-24 19:00:57 [http-nio-0.0.0.0-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-24 19:00:57 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-24 19:00:57 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-01-24 19:00:57 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.reset_token=?
+2026-01-24 19:00:57 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.resetPassword(..) | User: anonymousUser | Duration: 140ms
+2026-01-24 19:00:57 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    update
+        users 
+    set
+        address=?,
+        credit_limit=?,
+        credit_score=?,
+        email=?,
+        first_name=?,
+        last_name=?,
+        national_id=?,
+        password=?,
+        phone_number=?,
+        reset_token=?,
+        reset_token_expiry=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.j.config.AuditLoggingAspect - Successful Login: LoginRequest(email=wakarojoseph8@gmail.com, password=KAMAA)
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.login(..) | User: anonymousUser | Duration: 212ms
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: UserService.getUserByEmail(..) | User: wakarojoseph8@gmail.com | Duration: 2ms
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        l1_0.id,
+        l1_0.approved_at,
+        l1_0.approved_by,
+        l1_0.created_at,
+        l1_0.customer_id,
+        l1_0.disbursed_at,
+        l1_0.due_date,
+        l1_0.initiated_at,
+        l1_0.initiated_by,
+        l1_0.interest_rate,
+        l1_0.loan_number,
+        l1_0.monthly_installment,
+        l1_0.mpesa_transaction_id,
+        l1_0.outstanding_balance,
+        l1_0.paid_amount,
+        l1_0.principal_amount,
+        l1_0.purpose,
+        l1_0.rejection_reason,
+        l1_0.status,
+        l1_0.tenure_months,
+        l1_0.total_amount,
+        l1_0.updated_at 
+    from
+        loans l1_0 
+    left join
+        users c1_0 
+            on c1_0.id=l1_0.customer_id 
+    where
+        c1_0.id=?
+2026-01-24 19:01:11 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: LoanService.getCustomerLoans(..) | User: wakarojoseph8@gmail.com | Duration: 4ms
+2026-01-24 19:13:47 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=58s174ms).
+2026-01-24 19:24:06 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m19s143ms).
+2026-01-24 19:30:44 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m35s390ms).
+2026-01-24 20:52:17 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 20:52:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 20:52:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 22:53:16 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 56247 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 22:53:16 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 22:53:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 22:53:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 4 JPA repository interfaces.
+2026-01-24 22:53:17 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 22:53:17 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 22:53:17 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 22:53:17 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 22:53:17 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 791 ms
+2026-01-24 22:53:17 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 22:53:17 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@14e750c5
+2026-01-24 22:53:17 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 22:53:17 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 22:53:17 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 22:53:17 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 22:53:17 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 22:53:17 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 22:53:17 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.015s)
+2026-01-24 22:53:17 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 2
+2026-01-24 22:53:17 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-01-24 22:53:17 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 22:53:17 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 22:53:17 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 22:53:18 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 22:53:18 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 22:53:18 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 22:53:18 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 22:53:18 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 22:53:19 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 22:53:19 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4f3f8115, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3713ebe9, org.springframework.security.web.context.SecurityContextHolderFilter@39badc71, org.springframework.security.web.header.HeaderWriterFilter@2e6c69f, org.springframework.web.filter.CorsFilter@c04a1ca, org.springframework.security.web.authentication.logout.LogoutFilter@6b732d6, com.owen.jamiiloans.config.JwtAuthenticationFilter@2e76ade9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@75eed00f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6ae729fb, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7f37f6b6, org.springframework.security.web.session.SessionManagementFilter@6ca6a1a6, org.springframework.security.web.access.ExceptionTranslationFilter@1a8b10dd, org.springframework.security.web.access.intercept.AuthorizationFilter@506d7831]
+2026-01-24 22:53:19 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 22:53:19 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 3.014 seconds (process running for 3.372)
+2026-01-24 22:58:17 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 22:58:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 22:58:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-24 22:58:19 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Starting JamiiLoansApplication using Java 17.0.17 with PID 56492 (/Users/macbookair/Downloads/jamii-loans/target/classes started by macbookair in /Users/macbookair/Downloads/jamii-loans)
+2026-01-24 22:58:19 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-24 22:58:20 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24 22:58:20 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 23 ms. Found 4 JPA repository interfaces.
+2026-01-24 22:58:20 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-24 22:58:20 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-24 22:58:20 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-01-24 22:58:20 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-24 22:58:20 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 750 ms
+2026-01-24 22:58:20 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-24 22:58:20 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7911cc15
+2026-01-24 22:58:20 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-24 22:58:20 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2026-01-24 22:58:20 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2026-01-24 22:58:20 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2026-01-24 22:58:20 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/loandb (PostgreSQL 18.1)
+2026-01-24 22:58:20 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.1 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-01-24 22:58:20 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.011s)
+2026-01-24 22:58:20 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 2
+2026-01-24 22:58:20 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-01-24 22:58:20 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24 22:58:21 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-24 22:58:21 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-24 22:58:21 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24 22:58:21 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-24 22:58:21 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24 22:58:21 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 22:58:22 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24 22:58:22 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24 22:58:22 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6ca6a1a6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@378446f9, org.springframework.security.web.context.SecurityContextHolderFilter@7a63c618, org.springframework.security.web.header.HeaderWriterFilter@787f97b, org.springframework.web.filter.CorsFilter@669f2128, org.springframework.security.web.authentication.logout.LogoutFilter@40a923e6, com.owen.jamiiloans.config.JwtAuthenticationFilter@5620470a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@8dbe78f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@735a3e0d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@39badc71, org.springframework.security.web.session.SessionManagementFilter@41a56594, org.springframework.security.web.access.ExceptionTranslationFilter@34672fb, org.springframework.security.web.access.intercept.AuthorizationFilter@42927b0a]
+2026-01-24 22:58:22 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-01-24 22:58:22 [main] INFO  c.o.jamiiloans.JamiiLoansApplication - Started JamiiLoansApplication in 2.943 seconds (process running for 3.197)
+2026-01-24 22:58:53 [http-nio-0.0.0.0-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-24 22:58:53 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-24 22:58:53 [http-nio-0.0.0.0-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-01-24 22:58:53 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 22:58:56 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.service.EmailServiceImpl - Password reset email sent to owenoscar18@gmail.com
+2026-01-24 22:58:56 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.config.AuditLoggingAspect - Service Call: EmailServiceImpl.sendPasswordResetEmail(..) | User: anonymousUser | Duration: 2964ms
+2026-01-24 22:58:56 [http-nio-0.0.0.0-8080-exec-1] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.forgotPassword(..) | User: anonymousUser | Duration: 3023ms
+2026-01-24 22:58:56 [http-nio-0.0.0.0-8080-exec-1] DEBUG org.hibernate.SQL - 
+    update
+        users 
+    set
+        address=?,
+        credit_limit=?,
+        credit_score=?,
+        email=?,
+        first_name=?,
+        last_name=?,
+        national_id=?,
+        password=?,
+        phone_number=?,
+        reset_token=?,
+        reset_token_expiry=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-24 23:00:05 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.reset_token=?
+2026-01-24 23:00:05 [http-nio-0.0.0.0-8080-exec-2] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.resetPassword(..) | User: anonymousUser | Duration: 147ms
+2026-01-24 23:00:05 [http-nio-0.0.0.0-8080-exec-2] DEBUG org.hibernate.SQL - 
+    update
+        users 
+    set
+        address=?,
+        credit_limit=?,
+        credit_score=?,
+        email=?,
+        first_name=?,
+        last_name=?,
+        national_id=?,
+        password=?,
+        phone_number=?,
+        reset_token=?,
+        reset_token_expiry=?,
+        role=?,
+        status=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-24 23:00:27 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Successful Login: LoginRequest(email=owenoscar18@gmail.com, password=Admin!23)
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-3] INFO  c.o.j.config.AuditLoggingAspect - Service Call: AuthService.login(..) | User: anonymousUser | Duration: 325ms
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.address,
+        u1_0.created_at,
+        u1_0.credit_limit,
+        u1_0.credit_score,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.national_id,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.reset_token,
+        u1_0.reset_token_expiry,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-4] INFO  c.o.j.config.AuditLoggingAspect - Service Call: UserService.getUserByEmail(..) | User: owenoscar18@gmail.com | Duration: 3ms
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        l1_0.id,
+        l1_0.approved_at,
+        l1_0.approved_by,
+        l1_0.created_at,
+        l1_0.customer_id,
+        l1_0.disbursed_at,
+        l1_0.due_date,
+        l1_0.initiated_at,
+        l1_0.initiated_by,
+        l1_0.interest_rate,
+        l1_0.loan_number,
+        l1_0.monthly_installment,
+        l1_0.mpesa_transaction_id,
+        l1_0.outstanding_balance,
+        l1_0.paid_amount,
+        l1_0.principal_amount,
+        l1_0.purpose,
+        l1_0.rejection_reason,
+        l1_0.status,
+        l1_0.tenure_months,
+        l1_0.total_amount,
+        l1_0.updated_at 
+    from
+        loans l1_0 
+    left join
+        users c1_0 
+            on c1_0.id=l1_0.customer_id 
+    where
+        c1_0.id=?
+2026-01-24 23:00:28 [http-nio-0.0.0.0-8080-exec-4] INFO  c.o.j.config.AuditLoggingAspect - Service Call: LoanService.getCustomerLoans(..) | User: owenoscar18@gmail.com | Duration: 7ms
+2026-01-24 23:07:49 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24 23:07:49 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-24 23:07:49 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

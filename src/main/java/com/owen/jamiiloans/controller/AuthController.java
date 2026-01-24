@@ -1,9 +1,6 @@
 package com.owen.jamiiloans.controller;
 
-import com.owen.jamiiloans.dto.ApiResponse;
-import com.owen.jamiiloans.dto.AuthResponse;
-import com.owen.jamiiloans.dto.LoginRequest;
-import com.owen.jamiiloans.dto.RegisterCustomerRequest;
+import com.owen.jamiiloans.dto.*;
 import com.owen.jamiiloans.service.AuthService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.media.Content;
@@ -61,5 +58,24 @@ public class AuthController {
     ) {
         AuthResponse response = authService.login(request);
         return ResponseEntity.ok(ApiResponse.success(response, "Login successful"));
+    }
+
+    @PostMapping("/forgot-password")
+    public ResponseEntity<?> forgotPassword(
+            @RequestBody ForgotPasswordRequest request) {
+
+        authService.forgotPassword(request.getEmail());
+        return ResponseEntity.ok("Password reset link sent");
+    }
+
+    @PostMapping("/reset-password")
+    public ResponseEntity<?> resetPassword(
+            @RequestBody ResetPasswordRequest request) {
+
+        authService.resetPassword(
+                request.getToken(),
+                request.getNewPassword()
+        );
+        return ResponseEntity.ok("Password reset successful");
     }
 }
